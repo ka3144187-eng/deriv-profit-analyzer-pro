@@ -1,0 +1,6 @@
+{
+  "name": "Deriv Profit Analyzer Pro",
+  "description": "Professional real-time market analysis application connected to the official Deriv WebSocket API for genuine tick feeds and paired contract strategy analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
